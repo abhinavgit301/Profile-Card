@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <style>
+        .card {
+            width: 90%;
+            max-width: 325px;
+            margin: auto;
+            background: white;
+            border-radius: 16px;
+            border: 2.5px solid black;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+            margin-top: 100px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        img {
+            height: 140px;
+            width: 140px;
+            max-width: 100%;
+            object-fit: cover;
+            border-radius: 10%;
+            display: block;
+            margin: 0 auto 20px auto;
+            border: 2.5px solid rgb(67, 67, 245);
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: rgb(67, 67, 245);
+            color: floralwhite;
+            border: none;
+            border-radius: 8px;
+            margin: 5px;
+            padding: 0 15px;
+            height: 35px;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+            flex-grow: 1;
+            max-width: 120px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            color: rgb(255, 255, 255);
+        }
+
+        h2 {
+            margin: 0 0 5px 0;
+        }
+
+        p {
+            margin-bottom: 20px;
+            color: gray;
+            font-size: 18px;
+        }
+
+        @media (max-width: 640px) {
+            .button-group {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            button {
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <img src="blank-profile-picture.webp" alt="Profile image of Abhinav Dixit">
+        <h2>Abhinav Dixit</h2>
+        <p>Fresher at Scaler School of Technology</p>
+        <div class="button-group">
+            <button>CONTACT</button>
+            <button>PORTFOLIO</button>
+        </div>
+    </div>
+</body>
+
+</html>
